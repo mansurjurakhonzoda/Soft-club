@@ -1,0 +1,455 @@
+* {
+  margin: 0px;
+  font-family: sans-serif;
+}
+body {
+  background-color: #050539;
+}
+.header {
+  width: 1250px;
+  height: 48px;
+  padding: 10px;
+  margin: auto;
+  background-color: #80808059;
+  display: flex;
+  justify-content: space-between;
+  position: fixed;
+  top: 0;
+}
+.logo {
+  width: 91px;
+  height: 48px;
+}
+.head {
+  width: 225px;
+  height: 42px;
+  display: flex;
+  justify-content: space-between;
+  align-content: center;
+}
+a {
+  font-size: 16px;
+  color: oklch(0.704 0.04 256.788);
+  text-decoration: none;
+}
+.icons {
+  width: 225px;
+  height: 42px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.moon {
+  width: 24px;
+  height: 24px;
+}
+.ru {
+  width: 46px;
+  height: 2px;
+  color: oklch(0.704 0.04 256.788);
+  font-size: 14px;
+  border: 1px solid oklch(0.704 0.04 256.788);
+  text-align: center;
+  border-radius: 10px;
+  padding: 20px 12px;
+}
+.rus {
+  margin-top: -5px;
+}
+.inter {
+  width: 40px;
+  height: 2px;
+  padding: 20px;
+  text-align: center;
+  font-size: 14px;
+  border-radius: 10px;
+  border: 1px solid oklch(0.704 0.04 256.788);
+}
+.int {
+  color: #0284c7;
+  font-weight: 700;
+  padding-top: 10px;
+}
+.kursi {
+  width: 1020px;
+  height: 220px;
+  margin: auto;
+  padding: 150px 100px;
+  background-image: url("./kid.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  border-radius: 15px;
+}
+h1 {
+  width: 534px;
+  height: 100px;
+  font-size: 48px;
+  color: #fff;
+  font-weight: 700;
+  margin-bottom: 24px;
+  line-height: 50px;
+}
+.text {
+  width: 534px;
+  height: 42px;
+  margin-bottom: 24px;
+  font-size: 28px;
+  font-weight: 500;
+  color: #fff;
+}
+.knopchka {
+  font-size: 16px;
+  font-weight: 500;
+  padding: 12px 32px;
+  color: #0284c7;
+  border: 2px solid #0284c7;
+  border-radius: 40px;
+  background-color: none;
+}
+.knopchka:hover {
+  background-color: #0284c7;
+  color: #fff;
+}
+.grid {
+  width: 1220px;
+  height: 425px;
+  display: flex;
+  margin: auto;
+  margin-top: 40px;
+  justify-content: space-between;
+}
+.group {
+  width: 321px;
+  height: 361px;
+  padding: 32px;
+  border: 1px solid #808080;
+  box-shadow: 1px 1px 10px #808080;
+  background-color: #0c1e47;
+  border-radius: 15px;
+  align-content: space-between;
+  color: #fff;
+}
+h3 {
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+.grey-text {
+  font-size: 16px;
+  color: oklch(0.704 0.04 256.788);
+  margin-bottom: 90px;
+}
+.image {
+  width: 321px;
+  height: 192px;
+  margin: auto;
+}
+.style {
+  width: 210px;
+  height: 210px;
+  margin-left: 80px;
+}
+.section {
+  width: 1172px;
+  height: 496px;
+  padding: 64px 24px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+h2 {
+  width: 100%;
+  height: 42px;
+  color: #fff;
+  font-size: 28px;
+  margin-bottom: 32px;
+}
+.relative {
+  width: 526px;
+  height: 50px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  border-radius: 15px;
+  background-color: #0c1e47;
+}
+.relative:hover {
+  border-bottom: 4px solid #4800ff;
+}
+.iconka {
+  width: 20px;
+  height: 20px;
+  border: 2px solid #4800ff;
+  padding: 12px;
+  margin: 2px;
+  border-radius: 10px;
+}
+.texticonki {
+  width: 456px;
+  height: 56px;
+  color: #fff;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+.violeet:hover {
+  border-bottom: 2px solid #b300ff;
+}
+.violet {
+  border: 2px solid #b300ff;
+}
+.yellow:hover {
+  border-bottom: 2px solid #f59e0b;
+}
+.yelow {
+  border: 2px solid #f59e0b;
+}
+.green:hover {
+  border-bottom: 2px solid #0bf522;
+}
+.gren {
+  border: 2px solid #0bf522;
+}
+.red:hover {
+  border-bottom: 2px solid #f52a0b;
+}
+.redi {
+  border: 2px solid #f52a0b;
+}
+.greeni:hover {
+  border-bottom: 2px solid #0bf5ab;
+}
+.greni {
+  border: 2px solid #0bf5ab;
+}
+.numbers {
+  width: 1220px;
+  height: 350px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 100px;
+}
+.number {
+  width: 233px;
+  height: 300px;
+  padding: 24px;
+  border-radius: 15px;
+  border: 1px solid #808080;
+}
+.znachenie {
+  width: 148px;
+  height: 60px;
+  font-size: 40px;
+  color: #0284c7;
+  font-weight: 700;
+}
+.dop {
+  font-size: 18px;
+  color: #fff;
+  margin-top: 8px;
+  font-weight: 500;
+}
+.book {
+  width: 200px;
+  height: 200px;
+  padding: 16px;
+}
+.vipusk {
+  font-size: 28px;
+  margin-bottom: 32px;
+  margin-left: 33px;
+}
+.companies {
+  width: 1200px;
+  height: 106px;
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  overflow: auto;
+  flex-shrink: 0;
+  margin-bottom: 100px;
+}
+.company {
+  width: 120px;
+  padding-right: 50px;
+}
+.slukh {
+  font-size: 20px;
+  color: #fff;
+  margin-left: 33px;
+}
+.ucheniki {
+  width: 1220px;
+  height: 510px;
+  display: flex;
+  justify-content: space-between;
+  margin: auto;
+  margin-top: 50px;
+}
+.uchenik {
+  width: 284px;
+  height: 504px;
+  border-radius: 15px;
+}
+.certificat {
+  width: 1156px;
+  height: 328px;
+  padding: 32px;
+  margin: auto;
+  margin-top: 80px;
+  display: flex;
+  justify-content: space-between;
+  background-color: #1e293b;
+  border-radius: 15px;
+}
+div {
+  width: 479px;
+  height: 184px;
+  align-self: center;
+}
+.cert {
+  font-size: 40px;
+  color: #0284c7;
+  margin-bottom: 20px;
+}
+.cer {
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 50px;
+}
+.cert-knopka {
+  padding: 12px 32px;
+  color: #0284c7;
+  border: 2px solid #0284c7;
+  border-radius: 40px;
+  background-color: none;
+}
+.cert-knopka:hover {
+  background-color: #0284c7;
+  color: #fff;
+}
+.certificate-image {
+  width: 455px;
+  height: 328px;
+}
+.swipper {
+  width: 1220px;
+  height: 250px;
+  display: flex;
+  margin: auto;
+  margin-top: 50px;
+  margin-bottom: 50px;
+  flex-shrink: 0;
+  overflow: auto;
+}
+.team {
+  width: 237px;
+  height: 200px;
+  margin-right: 50px;
+}
+.pred {
+  width: 1233px;
+  height: 500px;
+  display: flex;
+  justify-content: space-around;
+  margin: auto;
+  margin-bottom: 100px;
+}
+.dark {
+  width: 496px;
+  height: 369px;
+  padding: 48px;
+  background-color: #161f2d;
+  border-radius: 15px;
+}
+.infi {
+  font-size: 20px;
+  font-weight: 500;
+  color: #fff;
+}
+.consultatsia {
+  width: 384px;
+  height: 410px;
+  padding: 32px;
+  background-color: #161f2d;
+  border-radius: 15px;
+}
+.tridcatdwa {
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 50px;
+}
+input {
+  width: 352px;
+  height: 48px;
+  padding: 4px 16px;
+  background-color: #172235;
+  border: 1px solid #4d4a4a;
+  border-radius: 15px;
+  margin-bottom: 30px;
+}
+button {
+  width: 384px;
+  height: 50px;
+  background-color: #050539;
+  color: #fff;
+  border: none;
+  border-radius: 15px;
+}
+#soglas {
+  width: 16px;
+  height: 16px;
+}
+label {
+  font-size: 14px;
+  color: #fff;
+  margin-left: 5px;
+}
+.end {
+  width: 1230px;
+  height: 184px;
+  padding: 16px;
+  display: flex;
+  justify-content: space-between;
+  background-color: #161f2d;
+}
+.soft {
+  width: 396px;
+  height: 184px;
+}
+ul {
+  list-style: none;
+  margin-top: -10px;
+}
+li {
+  font-size: 16px;
+  color: #fff;
+  margin-bottom: 8px;
+  line-height: 25px;
+}
+.abot {
+  font-size: 16px;
+  color: #fff;
+  margin-top: 8px;
+  margin-bottom: 8px;
+  text-decoration: none;
+}
+.icon {
+  color: #fff;
+  border-radius: 50%;
+  padding: 10px;
+  margin-right: 20px;
+}
+.f {
+  background-color: #0284c7;
+}
+.s {
+  background-color: #0c1e47;
+}
+.i {
+  background-color: #8c0bf5;
+}
+.w {
+  background-color: #0bf546;
+}

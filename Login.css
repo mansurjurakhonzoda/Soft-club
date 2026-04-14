@@ -1,0 +1,60 @@
+* {
+  margin: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: #030335;
+  display: flex;
+  justify-content: space-around;
+}
+.for {
+  width: 495px;
+  height: 459px;
+  display: flex;
+  flex-direction: column;
+  align-content: space-between;
+}
+.head {
+  width: 495px;
+  height: 40px;
+  display: flex;
+  justify-content: space-between;
+}
+.omuz {
+  width: 150px;
+  height: 30px;
+}
+.language {
+  width: 100px;
+  height: 40px;
+}
+.dannie {
+  width: 455px;
+  height: 200px;
+  padding: 20px;
+  background-color: #1a1a42;
+  border-radius: 15px;
+  margin-top: 175px;
+}
+h6 {
+  color: #fff;
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+input {
+  width: 430px;
+  height: 24px;
+  padding: 16px 14px;
+  background-color: #22225e;
+  border: 1px solid #4d4a4a;
+  border-radius: 15px;
+}
+button{
+    width: 455px;
+    height: 50px;
+    border-radius: 15px;
+    background-color: #22225e;
+    border: 1px solid #4d4a4a;
+    color: #fff;
+    margin-top: 30px;
+}

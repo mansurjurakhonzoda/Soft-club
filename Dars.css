@@ -1,0 +1,88 @@
+* {
+  margin: 0px;
+  font-family: Arial, Helvetica, sans-serif;
+}
+body {
+  background-color: #f6ebd8;
+  height: 1600px;
+}
+.dars {
+  width: 664px;
+  height: 164px;
+  margin-top: 12px;
+  margin-left: 300px;
+  border-radius: 15px;
+}
+.roygon {
+  width: 620px;
+  height: 680px;
+  padding: 22px 24px;
+  margin: 12px 0px;
+  margin-left: 300px;
+  border-radius: 15px;
+  border: 1px solid #cccccc;
+  border-top: 10px solid #5f2a04;
+  background-color: #ffffff;
+}
+.soft {
+  font-size: 32px;
+  color: #1f1f1f;
+}
+.text {
+  font-size: 15px;
+  color: #1f1f1f;
+  margin-top: 20px;
+  margin-bottom: 50px;
+}
+ul {
+  list-style: none;
+}
+li {
+  font-size: 15px;
+  color: #1f1f1f;
+  margin-bottom: 30px;
+}
+.bol {
+  margin-bottom: 0px;
+  margin-top: 20px;
+}
+.du {
+  margin-top: 50px;
+}
+.input {
+  width: 620px;
+  height: 90px;
+  padding: 24px;
+  background-color: #ffffff;
+  border: 1px solid #cccccc;
+  border-radius: 15px;
+  margin-left: 300px;
+  margin-bottom: 12px;
+}
+label {
+  font-size: 16px;
+  color: #1f1f1f;
+}
+input {
+  width: 295px;
+  height: 24px;
+  border: none;
+  padding: 5px;
+  margin-top: 30px;
+  border-bottom: 1px solid #cccccc;
+}
+input:focus {
+  outline: none;
+  border-bottom: 2px solid #5f2a04;
+}
+button{
+    width: 122px;
+    height: 36px;
+    padding: 0px 24px;
+    background-color: #5f2a04;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    font-weight: 700;
+    margin-left: 300px;
+}
